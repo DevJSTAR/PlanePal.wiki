@@ -1,5 +1,3 @@
-# PlanePal
-
 ### 🛩️ **Introduction**
 
 PlanePal is a cutting-edge Discord bot that simulates the thrill of managing virtual planes. Take control of your own airline operations, from purchasing and upgrading planes to optimizing your flight crew and earning cash.
