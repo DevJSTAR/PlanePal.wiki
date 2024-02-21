@@ -6,5 +6,5 @@ Welcome to the PlanePal wiki!
 ## 📜 [Full Command Reference](https://github.com/DevJSTAR/PlanePal/wiki/Commands)<br>
 ## ⚠ [Troubleshooting](https://github.com/DevJSTAR/PlanePal/wiki/Troubleshooting)
 ## 🚩 [Blacklisting](https://github.com/DevJSTAR/PlanePal/wiki/Blacklisting)<br>
-## 🔐 [Terms of Service](https://github.com/DevJSTAR/PlanePal/wiki/Terms)<br>
-## 📄 [Privacy Policy](https://github.com/DevJSTAR/PlanePal/wiki/Privacy)<br>
+## 📄 [Terms of Service](https://github.com/DevJSTAR/PlanePal/wiki/Terms)<br>
+## 🔐 [Privacy Policy](https://github.com/DevJSTAR/PlanePal/wiki/Privacy)<br>
