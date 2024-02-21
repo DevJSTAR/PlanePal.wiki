@@ -1,8 +1,8 @@
 # Getting Started with PlanePal! 🚀
 
-Welcome to PlanePal! 🛩️
+A guide to getting started with PlanePal! 🛩️
 
-## Changing Prefix
+## 🔧 Changing Prefix
 
 You can customize PlanePal's prefix using the `settings` command. Follow these steps:
 
@@ -43,7 +43,7 @@ To ensure PlanePal functions properly, it needs the following permissions:
 
 Without these minimum permissions, the bot may not work as expected.
 
-## <img src="https://cdn.discordapp.com/emojis/1209857339184779314" alt="Image" width="32" height="32"> Earning Cash!
+## 💰 Earning Cash!
 
 To get started earning, you already have a default plane "Cessna 172" in your hangar and a pilot named "John."
 
