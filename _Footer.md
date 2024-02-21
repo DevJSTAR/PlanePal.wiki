@@ -1,2 +1,2 @@
-[![Patreon](https://img.shields.io/badge/Donate-Patreon-orange.svg)](https://www.patreon.com/jstardev) [![DevServer](https://discord.com/api/guilds/1153672454426861598/widget.png?style=shield)](https://discord.gg/GbvXQXHY6Q) 
+[![Patreon](https://img.shields.io/badge/Donate-Patreon-orange.svg)](https://www.patreon.com/jstarsdev) [![DevServer](https://discord.com/api/guilds/1153672454426861598/widget.png?style=shield)](https://discord.gg/GbvXQXHY6Q) 
 [![GitHub stars](https://img.shields.io/github/stars/DevJSTAR/PlanePal.svg?style=social&label=Stars&style=flat)](https://github.com/DevJSTAR/PlanePal/stargazers)
