@@ -61,4 +61,4 @@
 ### 🔄 Changed
 
 - Further enhancements to the **about** command, including the addition of quotes.
-- Various bug fixes and improvements in premium settings and server settings commands.
+- Various bug fixes and improvements in premium settings and server settings commands.## 
