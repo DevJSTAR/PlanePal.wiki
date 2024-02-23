@@ -8,7 +8,7 @@ Hi there! I'm Muhammad Junaid, aka JSTAR, a 14-year-old full-stack web developer
 
 ### 🚀 Project Overview
 
-- **Current Version:** v0.1.0-alpha
+- **Current Version:** v0.1.2-alpha
 - **Status:** In alpha stages with 95% of features yet to be implemented
 - **Project Start Date:** February 15, 2023
 
