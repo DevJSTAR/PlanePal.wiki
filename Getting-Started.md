@@ -1,5 +1,3 @@
-# 🚀 Getting Started with PlanePal
-
 A guide to getting started with PlanePal! 🛩️
 
 ## 🔧 Changing Prefix
