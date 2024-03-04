@@ -1,0 +1,10 @@
+## Home
+- [ℹ About PlanePal](https://github.com/DevJSTAR/PlanePal/wiki/About-PlanePal)
+- [💰 Getting Started](https://github.com/DevJSTAR/PlanePal/wiki/Getting-Started)
+- [🌟 PlanePal Premium](https://github.com/DevJSTAR/PlanePal/wiki/PlanePal-Premium)
+- [📋 Command Documentation](https://github.com/DevJSTAR/PlanePal/wiki/Command-Documentation)
+- [⚠ Troubleshooting](https://github.com/DevJSTAR/PlanePal/wiki/Troubleshooting)
+- [📢 Changelog](https://github.com/DevJSTAR/PlanePal/wiki/Changelog)
+- [🚩 Blacklisting](https://github.com/DevJSTAR/PlanePal/wiki/Blacklisting)
+- [📄 Terms of Service](https://github.com/DevJSTAR/PlanePal/wiki/Terms)
+- [🔒 Privacy Policy](https://github.com/DevJSTAR/PlanePal/wiki/Privacy)
