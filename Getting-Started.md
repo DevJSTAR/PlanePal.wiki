@@ -14,7 +14,7 @@ You can customize PlanePal's prefix using the `settings` command. Follow these s
 
 ![Image](https://i.imgur.com/14E7C37.png)
 
-3. In the modal/form, click on `Customize` to set a new prefix.
+3. Click on `Customize` to set a new prefix.
 
 ![Image](https://i.imgur.com/DwUuFbH.png)
 
