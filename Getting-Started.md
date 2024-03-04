@@ -1,4 +1,20 @@
-A guide to getting started with PlanePal! 🛩️
+## 🚀 Getting Started
+
+A guide to getting started with PlanePal!
+
+## 💰 Earning Cash!
+
+You will start with 1,000 Pal Coins. To get started earning, you already have a default plane "Cessna 172" in your hangar and a pilot named "John".
+
+1. Run the `land` or `takeoff` command to earn your first Pal Coins.
+
+> [!NOTE]
+> The `land` and `takeoff` commands have a cooldown to prevent abuse.
+
+2. Redeem codes using the `redeem` command. Visit [Redeem Codes](https://github.com/DevJSTAR/PlanePal/wiki/Redeem-Codes) for a list.
+
+> [!TIP]
+> Use the code `RELEASE` to get 1,500 Pal Coins and kickstart your journey!
 
 ## 🔧 Changing Prefix
 
@@ -41,18 +57,4 @@ To ensure PlanePal functions properly, it needs the following permissions:
 
 Without these minimum permissions, the bot may not work as expected.
 
-## 💰 Earning Cash!
-
-To get started earning, you already have a default plane "Cessna 172" in your hangar and a pilot named "John."
-
-1. Run the `land` or `takeoff` command to earn your first Pal Coins.
-
-> [!NOTE]
-> The `land` and `takeoff` commands have a cooldown to prevent abuse.
-
-2. Redeem codes using the `redeem` command. Visit [Redeem Codes](https://github.com/DevJSTAR/PlanePal/wiki/Redeem-Codes) for a list.
-
-> [!TIP]
-> Use the code `RELEASE` to get 1,500 Pal Coins and kickstart your journey!
-
-You'll start with 1,000 Pal Coins. Happy flying! ✈️
+Happy flying! ✈️
