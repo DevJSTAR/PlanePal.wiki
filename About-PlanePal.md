@@ -8,27 +8,51 @@ Hi there! I'm Muhammad Junaid, aka JSTAR, a 14-year-old full-stack web developer
 
 ### 🚀 Project Overview
 
-- **Current Version:** v0.1.2-alpha
+- **Current Version:** v0.2.0-alpha
 - **Status:** In alpha stages with 95% of features yet to be implemented
-- **Project Start Date:** February 15, 2023
+- **Project Start Date:** February 15, 2023 (Initial development in Python)
 
-PlanePal, born from my idea, is now evolving into a feature-rich Discord bot. By the time of open-testing, it's anticipated to have 150+ commands, offering unparalleled features not seen in other Discord bots.
+PlanePal was initially developed in Python, starting on February 15, 2023. However, due to a lack of Python knowledge, the project underwent a transition to JavaScript (aoi.js) on September 22, 2023. This transition included testing in another bot, which concluded on October 7, 2023, leading to the integration of many new commands and features into PlanePal.
 
 ### 📈 Features (Alpha Stage)
 
-- 20+ interaction-based commands
-- Virtual social-media system for in-game schools
-- Flight search, stats tracking, and crash simulation
-- Premium features for message customization
-- Betting on plane races
-- Interactive hijack/robbery scenarios
-- Fund transfers and more!
+#### v0.1.0-alpha (October 7, 2023)
+
+- **land**: Find and help flights land!
+- **takeoff**: Find and help flights takeoff!
+- **help**: View the help page and other commands.
+- **balance**: Check your or someone else's wallet.
+- **statistics**: View the statistics of yours or the mentioned user.
+- **ping**: Get the bot's ping.
+- **setprefix**: Change the prefix of your server.
+
+#### v0.1.1-alpha (February 15, 2024)
+
+- **settings**: Change the bot, server, or premium settings. (Prefix command moved here)
+- **setprefix**: Deprecated; might be removed. Use **settings** for prefix changes.
+- Bug fixes and improvements.
+
+#### v0.1.2-alpha (February 15, 2024)
+
+- Significant improvements and changes in user experience.
+- Error handling and data handling enhancements.
+- Rewritten commands of land and takeoff for a new flight system.
+- Reworked commands (e.g., statistics) to include new flight system data.
+- Fixes for bypasses users could perform to access server or premium settings.
+
+#### v0.2.0-alpha (March 4, 2024)
+
+- **redeem**: Redeem codes for rewards.
+- **shop**: Explore various shops, with the Plane Shop currently being the primary option.
+- Additional bug fixes and improvements.
+
+> [!NOTE]
+> [Click here](https://github.com/DevJSTAR/PlanePal/wiki/Changelog) to explore additional and latest changelogs.
 
 ### ⚙️ Roadmap
 
 - Beta-Testing with 40+ commands
-- Open-testing with 150+ commands
-- Enhanced school system and social features
+- Open-testing with 80+ commands (Anticipated)
 
 ### 📅 Timeline
 
