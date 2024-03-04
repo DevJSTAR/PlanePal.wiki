@@ -14,7 +14,7 @@
 - **ping**: Get the bot's ping.
 - **setprefix**: Change prefix of your server; Deprecated.
 
-## [_v0.1.1-alpha_] - February 14, 2024
+## [_v0.1.1-alpha_] - February 4, 2024
 
 ### ✨ Added!
 
@@ -42,8 +42,8 @@
 
 ### ✨ Added!
 
-- **redeem**: Redeem codes to earn extra Pal Coins.
-- **shop**: Visit multiple shops. Currently only Plane shop is available.
+- **redeem**: Redeem codes for rewards.
+- **shop**: Explore various shops, with the Plane Shop currently being the primary option.
 
 ### 🔄 Changed
 
