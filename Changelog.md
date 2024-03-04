@@ -4,61 +4,47 @@
 
 ### ✨ Added!
 
-#### 💰 Economy Commands:
 - **land**: Find and help flights land!
 - **takeoff**: Find and help flights takeoff!
 - **bet**: Bet money on a plane and see if it succeeds or not!
-
-#### ❓ Help Commands:
 - **help**: View the help page and other commands.
 - **report**: Report a bug, user, or a server breaking rules.
-
-#### ℹ️ Information Commands:
 - **balance**: Check your or someone else's wallet.
 - **statistics**: View the statistics of yours or the mentioned user.
-
-#### 🛠️ Utility Commands:
 - **ping**: Get the bot's ping.
-- **setprefix**: Change prefix of your server.
+- **setprefix**: Change prefix of your server; Deprecated.
+
+## [_v0.1.1-alpha_] - February 14, 2024
+
+### ✨ Added!
+
+- **about**: Get information about this bot.
 - **settings**: Change the bot, server, or premium settings.
 
 ### 🔄 Changed
 
-- N/A
+- Bug fixes and improvements.
 
-## [_v0.1.0.1-alpha_] - October 8, 2023
+## [_v0.1.2-alpha_] - February 19, 2024
 
 ### 🔄 Changed
 
-- Moved **setprefix** inside **settings** command.
+- Addressed various bugs and optimized functionality in premium settings and server settings commands.
+- Revamped the **land** and **takeoff** commands, ensuring they now reward users with cash based on flight status.
+- Upgraded the flight data system with dedicated variables for distinct flight types, providing more accurate information.
+- Updated the **statistics** command by incorporating additional flight types for a comprehensive view of data.
+- Fixed a minor bug in **report** command.
+- Updated **about** command to showcase quotes by contributors.
+- Introduced robust security protocols in premium and server settings command to prevent potential misuse and enhance overall security.
+- Users will now receive informative errors for commands requiring specific permissions or needs, ensuring a clear understanding of any permission-related issues.
 
-## [_v0.1.1-alpha_] - February 4, 2024
+## [_v0.2.0-alpha_] - March 4, 2024
 
 ### ✨ Added!
 
-#### ℹ️ Information Commands:
-- **about**: Get information about this bot. Displays quotes by contributors.
+- **redeem**: Redeem codes to earn extra Pal Coins.
+- **shop**: Visit multiple shops. Currently only Plane shop is available.
 
 ### 🔄 Changed
 
-- Reworked **land** and **takeoff** commands to provide cash based on flight status.
-- Fixed bugs in **land** and **takeoff** commands.
-- Improved the flight data system with separate variables for different flight types.
-- Added separate flight type variables in the **statistics** command.
-- Fixed minor bug in **report** command.
-- Updated **about** command to showcase quotes by contributors.
-- Implemented error handling in premium and server settings commands to prevent misuse.
-- Added "Missing Permissions" errors for commands requiring specific permissions.
-
-## [_v0.1.1.1-alpha_] - February 4, 2024
-
-### 🔄 Changed
-
-- Minor bug fixes and improvements.
-
-## [_v0.1.2-alpha_] - February 4, 2024
-
-### 🔄 Changed
-
-- Further enhancements to the **about** command, including the addition of quotes.
-- Various bug fixes and improvements in premium settings and server settings commands.## 
+- Bug fixes and improvements.
