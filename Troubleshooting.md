@@ -1,6 +1,30 @@
-## 🚧 Troubleshooting
+## ⚠ Troubleshooting
 
-## 🛠 Common Error Codes
+Is something not working? Follow this guide to fix some common issues!
+
+## 🚧 General Troubleshooting
+### Check PlanePal's Permissions
+
+Does PlanePal have the necessary permissions to perform the action you want it to? Try re-adding PlanePal by [Clicking here](https://discord.com/api/oauth2/authorize?client_id=1075453827676897362&permissions=689946610753&scope=bot%20applications.commands) or double-check if PlanePal has these permissions:
+
+- [x] 📢 Create Invite
+- [x] 🔄 Change Nickname
+- [x] 🎣 Manage Webhooks
+- [x] 📖 Read Messages
+- [x] ✉️ Send Messages
+- [x] 🔗 Embed Links
+- [x] 📎 Attach Files
+- [x] 📚 Read Message History
+- [x] ➕ Add Reactions
+- [x] 🎭 Use External Emojis
+- [x] 📌 Use External Stickers
+- [x] 🤖 Use Application Commands
+- [x] 🕹️ Use Activities
+
+### Check Discord's Status
+It's possible that Discord may be having connectivity or latency issues. You can check Discord's status on their [Status Page](https://status.discord.com).
+
+## ⚠ Common Errors
 
 ### 🚫 Error Code 403: Forbidden Access
 - This error may occur when attempting to access commands without the necessary permissions.
@@ -19,22 +43,5 @@
 - Triggered when running a command without the required permissions.
 - For example, trying to change the server's prefix without the "Manage Server" permission.
 - The bot may also face this error if it lacks essential permissions for executing commands or styling them with emojis.
-
-## 🛠 Troubleshooting Steps
-
-To ensure PlanePal functions smoothly without encountering any error, ensure the bot has the following permissions:
-- [x] 📢 Create Invite
-- [x] 🔄 Change Nickname
-- [x] 🎣 Manage Webhooks
-- [x] 📖 Read Messages
-- [x] ✉️ Send Messages
-- [x] 🔗 Embed Links
-- [x] 📎 Attach Files
-- [x] 📚 Read Message History
-- [x] ➕ Add Reactions
-- [x] 🎭 Use External Emojis
-- [x] 📌 Use External Stickers
-- [x] 🤖 Use Application Commands
-- [x] 🕹️ Use Activities
 
 Please refer to this troubleshooting guide if you encounter any issues while using PlanePal. If problems persist, feel free to seek assistance or report it to our [Support Server](https://discord.gg/GbvXQXHY6Q)
