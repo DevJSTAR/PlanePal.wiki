@@ -1,0 +1,39 @@
+# 📖 Command Documentation
+
+## 💰 Economy Commands
+
+| Command | Usage | Description | Aliases |
+| --- | --- | --- | --- |
+| land | p!land | Find and help flights land. | N/A |
+| takeoff | p!takeoff | Find and help flights takeoff. | N/A |
+| bet | p!bet \<amount\> | Bet money on a plane and see if it succeeds or not. | N/A |
+| daily | p!daily | Claim coins daily for extra boost. | N/A |
+| redeem | p!redeem [code] | Redeem codes for rewards. | N/A |
+
+## 🛒 Shop Commands
+
+| Command | Usage | Description | Aliases |
+| --- | --- | --- | --- |
+| shop | p!shop | Explore various shops, purchase or sell items. | N/A |
+
+## ❓ Help Commands
+
+| Command | Usage | Description | Aliases |
+| --- | --- | --- | --- |
+| help | p!help | View the help page and other commands. | N/A |
+| report | p!report | Report a bug, user, or a server breaking rules. | support |
+
+## ℹ Information Commands
+
+| Command | Usage | Description | Aliases |
+| --- | --- | --- | --- |
+| about | p!about | Get information about this bot. Displays quotes by contributors. | credits |
+| balance | p!balance [@user] | Check your or someone else's wallet. | bal, wallet |
+| statistics | p!statistics [@user] | View the statistics of yours or the mentioned user. | stat, stats, statistic |
+
+## 🛠 Utility Commands
+
+| Command | Usage | Description | Aliases |
+| --- | --- | --- | --- |
+| ping | p!ping | Get the bot's ping. | N/A |
+| settings | p!settings | Change the bot, server, or premium settings. | setting |
