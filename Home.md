@@ -2,7 +2,7 @@ Welcome to the PlanePal wiki!
 
 ## ℹ [About PlanePal](https://github.com/DevJSTAR/PlanePal/wiki/About-PlanePal)<br>
 ## 💰 [Getting Started](https://github.com/DevJSTAR/PlanePal/wiki/Getting-Started)<br>
-## 🌟 [PlanePal Premium](https://github.com/DevJSTAR/PlanePal/wiki/Premium)<br>
+## 🌟 [PlanePal Premium](https://github.com/DevJSTAR/PlanePal/wiki/PlanePal-Premium)<br>
 ## 📜 [Command Documentation](https://github.com/DevJSTAR/PlanePal/wiki/Commands)<br>
 ## ⚠ [Troubleshooting](https://github.com/DevJSTAR/PlanePal/wiki/Troubleshooting)<br>
 ## 📢 [Changelog](https://github.com/DevJSTAR/PlanePal/wiki/Changelog)<br>
