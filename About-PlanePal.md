@@ -24,12 +24,12 @@ PlanePal was initially developed in Python, starting on February 15, 2023. Howev
 - **balance**: Check your or someone else's wallet.
 - **statistics**: View the statistics of yours or the mentioned user.
 - **ping**: Get the bot's ping.
-- **setprefix**: Change the prefix of your server.
+- **setprefix**: Change the prefix of your server; Deprecated.
 
-#### v0.1.1-alpha (February 14, 2024)
+#### v0.1.1-alpha (February 4, 2024)
 
+- **about**: Get information about this bot.
 - **settings**: Change the bot, server, or premium settings. (Prefix command moved here)
-- **setprefix**: Deprecated; might be removed. Use **settings** for prefix changes.
 - Bug fixes and improvements.
 
 #### v0.1.2-alpha (February 19, 2024)
