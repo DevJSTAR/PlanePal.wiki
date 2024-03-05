@@ -39,6 +39,11 @@ It's possible that Discord may be having connectivity or latency issues. You can
 - Occurs when attempting to run a command that is currently on cooldown.
 - Users will need to wait until the cooldown period expires before reusing the command.
 
+### 🌟 Error Code 402: Premium Required
+- This error arises when attempting to access premium-exclusive features or commands without an active premium subscription.
+- Examples include trying to use premium-only commands, access premium settings, or utilize features reserved for premium users.
+- To resolve this issue, users are encouraged to purchase a premium subscription. Visit our [Support Server](https://discord.gg/GbvXQXHY6Q) for more information on obtaining premium access.
+
 ### 🔐 Error Code 4011: Missing Permissions
 - Triggered when running a command without the required permissions.
 - For example, trying to change the server's prefix without the "Manage Server" permission.
