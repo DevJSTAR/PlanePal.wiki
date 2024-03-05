@@ -43,6 +43,7 @@
 ### ✨ Added!
 
 - **daily**: Claim coins daily for extra boost.
+- **weekly**: Claim coins weekly for extra boost.
 - **redeem**: Redeem codes for rewards.
 - **shop**: Explore various shops, with the Plane Shop currently being the primary option.
 
