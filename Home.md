@@ -4,7 +4,7 @@ Welcome to the PlanePal wiki!
 ## 💰 [Getting Started](https://github.com/DevJSTAR/PlanePal/wiki/Getting-Started)<br>
 ## 🌟 [PlanePal Premium](https://github.com/DevJSTAR/PlanePal/wiki/PlanePal-Premium)<br>
 ## 🏷 [Redeem Codes](https://github.com/DevJSTAR/PlanePal/wiki/Redeem-Codes)<br>
-## 📖 [Command Documentation](https://github.com/DevJSTAR/PlanePal/wiki/Command-Documentation)<br>
+## 📋 [Command Documentation](https://github.com/DevJSTAR/PlanePal/wiki/Command-Documentation)<br>
 ## ⚠ [Troubleshooting](https://github.com/DevJSTAR/PlanePal/wiki/Troubleshooting)<br>
 ## 📢 [Changelog](https://github.com/DevJSTAR/PlanePal/wiki/Changelog)<br>
 ## 🚩 [Blacklisting](https://github.com/DevJSTAR/PlanePal/wiki/Blacklisting)<br>
