@@ -6,7 +6,7 @@ These Terms of Service (the "Terms") form a binding contract between you and [JS
 
 Please review these Terms carefully. They provide important information about the services we offer. By accessing and using our services, you agree to be bound by these Terms. If you do not agree to all of these Terms, you may not use or access our services.
 
-**Modification of Terms:** We may update and modify these Terms to improve our services. We reserve the right to change the Terms at any time. In case of modifications, we will provide notice through our site or other means. Your continued use of the services after the modified Terms are effective indicates your acceptance of the changes.
+**Modification of Terms:** We may update and modify these Terms to improve our services. We reserve the right to change the Terms at any time. In case of modifications, we will provide notice through our server or other means. Your continued use of the services after the modified Terms are effective indicates your acceptance of the changes.
 
 **Privacy:** At PlanePal, we prioritize the privacy of our users. Please review our [Privacy Policy](https://github.com/DevJSTAR/PlanePal/wiki/Privacy) for information on how we collect, use, and protect your personal data.
 
