@@ -2,6 +2,7 @@
 ### [ℹ About PlanePal](https://github.com/DevJSTAR/PlanePal/wiki/About-PlanePal)
 ### [💰 Getting Started](https://github.com/DevJSTAR/PlanePal/wiki/Getting-Started)
 ### [🌟 PlanePal Premium](https://github.com/DevJSTAR/PlanePal/wiki/PlanePal-Premium)
+### 🏷 [Redeem Codes](https://github.com/DevJSTAR/PlanePal/wiki/Redeem-Codes)<br>
 ### [📋 Command Documentation](https://github.com/DevJSTAR/PlanePal/wiki/Command-Documentation)
 ### [⚠ Troubleshooting](https://github.com/DevJSTAR/PlanePal/wiki/Troubleshooting)
 ### [📢 Changelog](https://github.com/DevJSTAR/PlanePal/wiki/Changelog)
