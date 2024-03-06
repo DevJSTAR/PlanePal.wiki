@@ -1,6 +1,6 @@
-**Effective Date: [Release Date]**
+**Effective date: [Release Date]**
 
-This Privacy Policy outlines how we collect, use, disclose, and protect your information when you use our services.
+Welcome to PlanePal, a service provided by [JSTAR's Dévelopment](https://jstarsdevelopment.github.io). Please read the following privacy policy carefully, as this outlines how we collect, use, disclose, and protect your information when you use our PlanePal services. If you have any questions, concerns, or comments regarding these policies, please contact us at botplanepal@gmail.com or our [Support Server](https://discord.gg/GbvXQXHY6Q).
 
 ## **Data Collection**
 
