@@ -8,10 +8,12 @@ You will start with 1,000 Pal Coins. To get started earning, you already have a 
 
 1. Run the `land` or `takeoff` command to earn your first Pal Coins.
 
+2. Run the `daily` and `weekly (premium-only)` command regularly to earn a huge amount of cash to fund your airline!
+
 > [!NOTE]
 > The `land` and `takeoff` commands have a cooldown to prevent abuse.
 
-2. Redeem codes using the `redeem` command. Visit [Redeem Codes](https://github.com/DevJSTAR/PlanePal/wiki/Redeem-Codes) for a list.
+3. Redeem codes using the `redeem` command. Visit [Redeem Codes](https://github.com/DevJSTAR/PlanePal/wiki/Redeem-Codes) for a list.
 
 > [!TIP]
 > Use the code `RELEASE` to get 1,500 Pal Coins and kickstart your journey!
@@ -37,24 +39,6 @@ You can customize PlanePal's prefix using the `settings` command. Follow these s
 ![Image](https://i.imgur.com/rrpT0Iz.png)
 
 > [!IMPORTANT]
-> Double-check the permissions in your server settings to ensure a smooth experience with PlanePal.
-
-To ensure PlanePal functions properly, it needs the following permissions:
-
-- [x] 📢 Create Invite
-- [x] 🔄 Change Nickname
-- [x] 🎣 Manage Webhooks
-- [x] 📖 Read Messages
-- [x] ✉️ Send Messages
-- [x] 🔗 Embed Links
-- [x] 📎 Attach Files
-- [x] 📚 Read Message History
-- [x] ➕ Add Reactions
-- [x] 🎭 Use External Emojis
-- [x] 📌 Use External Stickers
-- [x] 🤖 Use Application Commands
-- [x] 🕹️ Use Activities
-
-Without these minimum permissions, the bot may not work as expected.
+> Double-check the permissions in your server settings to ensure a smooth experience with PlanePal. Check [Troubleshooting](https://github.com/DevJSTAR/PlanePal/wiki/Troubleshooting#check-planepals-permissions) for more information.
 
 Happy flying! ✈️
