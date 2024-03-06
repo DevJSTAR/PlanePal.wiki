@@ -2,6 +2,9 @@
 
 A guide to getting started with PlanePal!
 
+> [!IMPORTANT]
+> Double-check the permissions in your server settings to ensure a smooth experience with PlanePal. Check [Troubleshooting](https://github.com/DevJSTAR/PlanePal/wiki/Troubleshooting#check-planepals-permissions) for more information.
+
 ## 💰 Earning Cash!
 
 You will start with 1,000 Pal Coins. To get started earning, you already have a default plane "Cessna 172" in your hangar and a pilot named "John".
@@ -37,8 +40,5 @@ You can customize PlanePal's prefix using the `settings` command. Follow these s
 4. Type your new prefix in the textbox, for example, `>>`. Press `Submit`.
 
 ![Image](https://i.imgur.com/rrpT0Iz.png)
-
-> [!IMPORTANT]
-> Double-check the permissions in your server settings to ensure a smooth experience with PlanePal. Check [Troubleshooting](https://github.com/DevJSTAR/PlanePal/wiki/Troubleshooting#check-planepals-permissions) for more information.
 
 Happy flying! ✈️
