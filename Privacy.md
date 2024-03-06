@@ -1,4 +1,4 @@
-**Effective Date: [Date]**
+**Effective Date: [Release Date]**
 
 This Privacy Policy outlines how we collect, use, disclose, and protect your information when you use our services.
 
