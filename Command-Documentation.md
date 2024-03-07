@@ -9,7 +9,7 @@
 | bet | p!bet \<amount\> | Bet money on a plane and see if it succeeds or not. | N/A |
 | daily | p!daily | Claim coins daily for extra boost. | N/A |
 | weekly | p!weekly | Claim coins daily for extra boost. | N/A |
-| redeem | p!redeem [code] | Redeem codes for rewards. | N/A |
+| redeem | p!redeem \<code\> | Redeem codes for rewards. | N/A |
 
 ## 🛒 Shop Commands
 
