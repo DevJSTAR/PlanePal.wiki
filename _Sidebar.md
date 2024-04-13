@@ -7,6 +7,7 @@
 ### [⚠ Troubleshooting](https://github.com/DevJSTAR/PlanePal/wiki/Troubleshooting)
 ### [📢 Changelog](https://github.com/DevJSTAR/PlanePal/wiki/Changelog)
 ### [🚩 Blacklisting](https://github.com/DevJSTAR/PlanePal/wiki/Blacklisting)
+### [💳 Credits](https://github.com/DevJSTAR/PlanePal/wiki/Credits)
 ### [📄 Terms of Service](https://github.com/DevJSTAR/PlanePal/wiki/Terms)
 ### [🔒 Privacy Policy](https://github.com/DevJSTAR/PlanePal/wiki/Privacy)
 
