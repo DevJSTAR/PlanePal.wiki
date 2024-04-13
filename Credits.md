@@ -1,0 +1,34 @@
+# 💳 Credits
+
+Welcome to the Credits section of PlanePal. Here are the names listed of the beautiful people who helped PlanePal stand on its feet and decorated it!
+
+# 👨🏻‍💻 Programming
+
+## 💻 Development
+
+- **[JSTAR](https://linktr.ee/jstarsdev)** – Founder, and Developer of PlanePal.
+
+## 🧪 Testing
+
+- **[ViPSeCuRe](https://instagram.com/vipsecure_real/)** – Code Contributor and a Beta Tester.
+- **[Jinzo](https://github.com/pernio)** – Advisor, Beta Tester.
+- **Hyper Hunter** – Beta Tester
+- **DJ15** – Beta Tester
+- **Haseebo** – Beta Tester
+- **AlphaYG** – Beta Tester
+
+# 🎭 Graphics
+
+## 🎨 Designers
+
+- **[JSTAR](https://linktr.ee/jstarsdev)** – Founder, and Developer of PlanePal.
+
+## ✨ Used from sources
+
+- <img src="https://cdn.discordapp.com/emojis/1155227886551310357.png" height="30px" width="30px"> – Made by **[Kiranshastry](https://www.flaticon.com/authors/kiranshastry)** *(taken from [FlatIcon](https://flaticon.com))*
+- <img src="https://cdn.discordapp.com/emojis/1155249700182704148.png" height="30px" width="30px"> – Made by **[redempticon](https://flaticon.com/authors/redempticon)** *(taken from [FlatIcon](https://flaticon.com))*
+- <img src="https://cdn.discordapp.com/emojis/1155228515885650020.png" height="30px" width="30px"> – Made by **[Freepik](https://flaticon.com/authors/freepik)** *(taken from [FlatIcon](https://flaticon.com))*
+- <img src="https://cdn.discordapp.com/emojis/1154792473994985544.png" height="30px" width="30px"> – Made by **[Freepik](https://flaticon.com/authors/freepik)** *(taken from [FlatIcon](https://flaticon.com))*
+
+> [!NOTE]
+> **Please note that not all emojis (and their authors) have been listed here due to anonymous profiles, unknown sources or other reasons. Tried our best to include all emojis (which can be seen by anyone) here.**
