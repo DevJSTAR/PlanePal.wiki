@@ -10,7 +10,7 @@ Welcome to the Credits section of PlanePal. Here are the names listed of the bea
 
 ## 🧪 Testing
 
-- **[ViPSeCuRe](https://instagram.com/vipsecure_real/)** – Code Contributor and a Beta Tester.
+- **[ViPSeCuRe](https://instagram.com/vipsecure_real/)** – Code Contributor, Beta Tester.
 - **[Jinzo](https://github.com/pernio)** – Advisor, Beta Tester.
 - **Hyper Hunter** – Beta Tester
 - **DJ15** – Beta Tester
