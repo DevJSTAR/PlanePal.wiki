@@ -43,7 +43,7 @@ It's possible that Discord may be having connectivity or latency issues. You can
 ### 🚧 Error Code 501: Work in Progress (WIP)
 - Hang tight! You've wandered into a work zone. This feature is currently under construction by our talented developers.
 - Keep an eye out for future updates as we refine and polish this command. We appreciate your patience!
-- For more details or to share your thoughts, join our [Discord server](https://discord.gg/GbvXQXHY6Q) and engage with the community.
+- For more details or to share your thoughts, join our [Discord Server](https://discord.gg/GbvXQXHY6Q) and engage with the community.
 
 ### 🕐 Error Code 503: Cooldown
 - Occurs when attempting to run a command that is currently on cooldown.
