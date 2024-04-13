@@ -8,5 +8,6 @@ Welcome to the PlanePal wiki!
 ## ⚠ [Troubleshooting](https://github.com/DevJSTAR/PlanePal/wiki/Troubleshooting)<br>
 ## 📢 [Changelog](https://github.com/DevJSTAR/PlanePal/wiki/Changelog)<br>
 ## 🚩 [Blacklisting](https://github.com/DevJSTAR/PlanePal/wiki/Blacklisting)<br>
+## 💳 [Credits](https://github.com/DevJSTAR/PlanePal/wiki/Credits)<br>
 ## 📄 [Terms of Service](https://github.com/DevJSTAR/PlanePal/wiki/Terms)<br>
 ## 🔒 [Privacy Policy](https://github.com/DevJSTAR/PlanePal/wiki/Privacy)
