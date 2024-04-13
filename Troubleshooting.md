@@ -26,23 +26,28 @@ It's possible that Discord may be having connectivity or latency issues. You can
 
 ## ⚠ Common Errors
 
+### 🌟 Error Code 402: Premium Required
+- This error arises when attempting to access premium-exclusive features or commands without an active premium subscription.
+- Examples include trying to use premium-only commands, access premium settings, or utilize features reserved for premium users.
+- To resolve this issue, users are encouraged to purchase a premium subscription. Visit our [Support Server](https://discord.gg/GbvXQXHY6Q) for more information on obtaining premium access.
+
 ### 🚫 Error Code 403: Forbidden Access
 - This error may occur when attempting to access commands without the necessary permissions.
 - Examples include trying to access premium settings without a premium subscription or accessing server settings without the "Manage Server" permission.
-- Bans at either the user or server level can also trigger this error.
+- If (you, or a server you are executing this in is) banned, will trigger this error.
 
 ### ❌ Error Code 409: Already Obtained
 - This error is encountered when attempting to claim or obtain an item that has already been acquired.
 - For instance, trying to redeem a code that has already been redeemed will trigger this error.
 
+### 🚧 Error Code 501: Work in Progress (WIP)
+- Hang tight! You've wandered into a work zone. This feature is currently under construction by our talented developers.
+- Keep an eye out for future updates as we refine and polish this command. We appreciate your patience!
+- For more details or to share your thoughts, join our [Discord server](https://discord.gg/GbvXQXHY6Q) and engage with the community.
+
 ### 🕐 Error Code 503: Cooldown
 - Occurs when attempting to run a command that is currently on cooldown.
 - Users will need to wait until the cooldown period expires before reusing the command.
-
-### 🌟 Error Code 402: Premium Required
-- This error arises when attempting to access premium-exclusive features or commands without an active premium subscription.
-- Examples include trying to use premium-only commands, access premium settings, or utilize features reserved for premium users.
-- To resolve this issue, users are encouraged to purchase a premium subscription. Visit our [Support Server](https://discord.gg/GbvXQXHY6Q) for more information on obtaining premium access.
 
 ### 🔐 Error Code 4011: Missing Permissions
 - Triggered when running a command without the required permissions.
