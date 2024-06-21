@@ -55,8 +55,8 @@ PlanePal was initially developed in Python, starting on February 15, 2023. Howev
 
 ### ⚙️ Roadmap
 
-- Beta-Testing with 40+ commands
-- Open-testing with 80+ commands (Anticipated)
+- Beta-Testing with 20+ independent commands
+- Open-testing with 30+ independent commands (Anticipated)
 
 ### 📅 Timeline
 
