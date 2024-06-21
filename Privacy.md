@@ -14,7 +14,7 @@ When you use PlanePal, we collect various types of information necessary to enha
 - Discord-related information (ID, Username, Avatar, Join Date)
 - Guild-related information (ID, Name, Icon, Owner, Creation Date)
 
-Additionally, we collect server invite links in cases where unauthorized or restricted commands are detected, ensuring the security of PlanePal and the servers it operates in.
+Additionally, we collect server invite links and more information in cases where unauthorized or restricted commands are detected, ensuring the security of PlanePal and the servers it operates in.
 
 ## **Security Measures**
 
