@@ -31,4 +31,4 @@ Welcome to the Credits section of PlanePal. Here are the names listed of the bea
 - <img src="https://cdn.discordapp.com/emojis/1154792473994985544.png" height="30px" width="30px"> – Made by **[Freepik](https://flaticon.com/authors/freepik)** *(taken from [FlatIcon](https://flaticon.com))*
 
 > [!NOTE]
-> **Please note that not all emojis (and their authors) have been listed here due to anonymous profiles, unknown sources or other reasons. Tried our best to include all emojis (which can be seen by anyone) here.**
+> **Please note that not all emojis (and their authors) have been listed here due to anonymous profiles, unknown sources or other reasons. Tried our best to include all emojis (which can be seen by anyone) here. If you own any emoji used in PlanePal then kindly contact us via our support server.**
