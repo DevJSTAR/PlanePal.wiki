@@ -14,7 +14,7 @@ Hi there! I'm Muhammad Junaid, aka JSTAR, a 14-year-old full-stack web developer
 - **Status:** In alpha stages with 95% of features yet to be implemented
 - **Project Start Date:** February 15, 2023 (Initial development in Python)
 
-PlanePal was initially developed in Python, starting on February 15, 2023. However, due to a lack of Python knowledge, the project underwent a transition to JavaScript (aoi.js) on September 22, 2023. This transition included testing in another bot, which concluded on October 7, 2023, leading to the integration of many new commands and features into PlanePal.
+PlanePal was initially developed in Python, starting on February 15, 2023. However, due to a lack of Python knowledge, the project underwent a transition to JavaScript ([aoi.js](https://aoi.js.org/)) on September 22, 2023. This transition included testing in another bot, which concluded on October 7, 2023, leading to the integration of many new commands and features into PlanePal.
 
 ### 📈 Features (Alpha Stage)
 
