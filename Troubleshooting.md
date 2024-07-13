@@ -41,8 +41,8 @@ It's possible that Discord may be having connectivity or latency issues. You can
 - For instance, trying to redeem a code that has already been redeemed will trigger this error.
 
 ### 🐛 Error Code 500: Unexpected Error
-- This error occurs when a command which was ran encountered some unexpected errors or has a bug, this may have occurred because of [Missing Permissions](https://github.com/DevJSTAR/PlanePal/wiki/Troubleshooting/#-error-code-4011-missing-permissions) or some other reasons.
-- Make sure to report it to our [Support Server](https://discord.gg/GbvXQXHY6Q) with screenshots and additional information so we can have a better look into why this happened.
+- This error occurs when a command encounters an unexpected error or bug. This may happen due to [Missing Permissions](https://github.com/DevJSTAR/PlanePal/wiki/Troubleshooting/#-error-code-4011-missing-permissions) or other reasons.
+- Make sure to report it to our [Support Server](https://discord.gg/GbvXQXHY6Q) with screenshots and additional information so we can investigate further.
 
 ### 🚧 Error Code 501: Work in Progress (WIP)
 - Hang tight! You've wandered into a work zone. This feature is currently under construction by our talented developers.
