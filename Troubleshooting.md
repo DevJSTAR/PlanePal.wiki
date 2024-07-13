@@ -5,7 +5,7 @@ Is something not working? Follow this guide to fix some common issues!
 ## 🚧 General Troubleshooting
 ### Check PlanePal's Permissions
 
-Does PlanePal have the necessary permissions to perform the action you want it to? Try re-adding PlanePal by [Clicking here](https://discord.com/api/oauth2/authorize?client_id=1075453827676897362&permissions=689946610753&scope=bot%20applications.commands) or double-check if PlanePal has these permissions:
+Does PlanePal have the necessary permissions to perform the action you want it to? Try re-adding PlanePal by [clicking here](https://discord.com/api/oauth2/authorize?client_id=1075453827676897362&permissions=689946610753&scope=bot%20applications.commands) or double-check if PlanePal has these permissions:
 
 - [x] 📢 Create Invite
 - [x] 🔄 Change Nickname
@@ -39,6 +39,10 @@ It's possible that Discord may be having connectivity or latency issues. You can
 ### ❌ Error Code 409: Already Obtained
 - This error is encountered when attempting to claim or obtain an item that has already been acquired.
 - For instance, trying to redeem a code that has already been redeemed will trigger this error.
+
+### 🐛 Error Code 500: Unexpected Error
+- This error occurs when a command which was ran encountered some unexpected errors or has a bug, this may have occurred because of [Missing Permissions](https://github.com/DevJSTAR/PlanePal/wiki/Troubleshooting/#-error-code-4011-missing-permissions) or some other reasons.
+- Make sure to report it to our [Support Server](https://discord.gg/GbvXQXHY6Q) with screenshots and additional information so we can have a better look into why this happened.
 
 ### 🚧 Error Code 501: Work in Progress (WIP)
 - Hang tight! You've wandered into a work zone. This feature is currently under construction by our talented developers.
