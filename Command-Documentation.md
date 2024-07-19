@@ -7,6 +7,7 @@
 | land | p!land | Find and help flights land. | N/A |
 | takeoff | p!takeoff | Find and help flights takeoff. | N/A |
 | bet | p!bet \<amount\> | Bet money on a plane and see if it succeeds or not. | N/A |
+| give | p!give <@user> <amount> | Transfer funds to other airlines to help them. | share, transfer |
 | redeem | p!redeem \<code\> | Redeem codes for rewards. | N/A |
 | daily | p!daily | Claim coins daily for extra boost. | N/A |
 | weekly | p!weekly | Claim coins daily for extra boost. | N/A |
@@ -22,7 +23,7 @@
 | Command | Usage | Description | Aliases |
 | --- | --- | --- | --- |
 | help | p!help | View the help page and other commands. | N/A |
-| report | p!report | Report a bug, user, or a server breaking rules. | support |
+| report | p!report | Report a bug, user, or a server breaking rules. | N/A |
 
 ## ℹ Information Commands
 
