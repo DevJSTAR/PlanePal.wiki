@@ -37,6 +37,6 @@
 
 | Command | Usage | Description | Aliases |
 | --- | --- | --- | --- |
-| ping | /ping | Get the bot's ping. | N/A |
+| ping | </ping:1263497294683050008> | Get the bot's ping. | N/A |
 | invite | /invite | Invite PlanePal to your server. | N/A |
 | settings | p!settings | Change the bot, server, or premium settings. | setting |
