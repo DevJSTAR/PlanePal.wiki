@@ -10,7 +10,7 @@
 | give | p!give \<@user\> \<amount\> | Transfer funds to other airlines to help them. | share, transfer |
 | redeem | p!redeem \<code\> | Redeem codes to earn awesome rewards! | N/A |
 | daily | p!daily | Claim coins daily for extra boost. | N/A |
-| weekly | p!weekly | Claim coins daily for extra boost. | N/A |
+| weekly | p!weekly | Claim coins weekly for extra boost. | N/A |
 
 ## 🛒 Shop Commands
 
