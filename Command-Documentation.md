@@ -7,7 +7,7 @@
 | land | p!land | Find and help flights land. | N/A |
 | takeoff | p!takeoff | Find and help flights takeoff. | N/A |
 | bet | p!bet \<amount\> | Bet money on a plane and see if it succeeds or not. | N/A |
-| give | p!give <@user> amount> | Transfer funds to other airlines to help them. | share, transfer |
+| give | p!give \<@user\> \<amount\> | Transfer funds to other airlines to help them. | share, transfer |
 | redeem | p!redeem \<code\> | Redeem codes to earn awesome rewards! | N/A |
 | daily | p!daily | Claim coins daily for extra boost. | N/A |
 | weekly | p!weekly | Claim coins daily for extra boost. | N/A |
@@ -30,8 +30,8 @@
 | Command | Usage | Description | Aliases |
 | --- | --- | --- | --- |
 | about | p!about | Get information about this bot. Displays quotes by contributors. | credits |
-| balance | p!balance [@user] | Check your or someone else's wallet. | bal, wallet |
-| statistics | p!statistics [@user] | View the statistics of yours or the mentioned user. | stat, stats, statistic |
+| balance | p!balance \[@user\] | Check your or someone else's wallet. | bal, wallet |
+| statistics | p!statistics \[@user\] | View the statistics of yours or the mentioned user. | stat, stats, statistic |
 
 ## 🛠 Utility Commands
 
