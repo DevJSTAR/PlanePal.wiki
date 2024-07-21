@@ -14,7 +14,7 @@ Welcome to the Credits section of PlanePal. Here are the names listed of the bea
 - **[dev_jinzo](https://github.com/pernio)** – Advisor, Beta Tester.
 - **toooast.** – Code Contributor, Beta Tester.
 - **hyperhunter** – Beta Tester
-- **_.deejay_** – Beta Tester
+- **\_.deejay\_** – Beta Tester
 - **haseebo** – Beta Tester
 - **alphayg** – Beta Tester
 
