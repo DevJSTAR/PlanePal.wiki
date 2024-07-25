@@ -2,7 +2,7 @@
 
 **Effective Date: [Release Date]**
 
-Welcome to PlanePal, a service provided by [JSTAR's Dévelopment](https://jstarsdevelopment.github.io). Please read the following terms carefully, as they outline the rules and restrictions that govern your use of our PlanePal services. If you have any questions, concerns, or comments regarding these terms or our services, please contact us at planepalbot@gmail.com or our [Support Server](https://discord.gg/GbvXQXHY6Q).
+Welcome to PlanePal, a service provided by [JSTAR's Dévelopment](https://jstarsdevelopment.github.io). Please read the following terms carefully, as they outline the rules and restrictions that govern your use of our PlanePal Discord bot. If you have any questions, concerns, or comments regarding these terms or our services, please contact us at planepalbot@gmail.com or our [Support Server](https://discord.gg/GbvXQXHY6Q).
 
 These Terms of Service (the "Terms") form a binding contract between you and [JSTAR's Dévelopment](https://jstarsdevelopment.github.io) ("PlanePal," "we," "us," or "our"). Your use of PlanePal services signifies your agreement to all of these Terms. These Terms include the provisions in this document, along with those in our Privacy Policy. Additionally, certain services may have their own policies, rules, and conditions ("Additional Terms"), which are incorporated herein by reference. By using or participating in such services, you agree to comply with these Additional Terms.
 
@@ -30,7 +30,7 @@ We may update and modify these Terms to improve our services. We reserve the rig
 
 ## Privacy
 
-At PlanePal, we prioritize the privacy of our users. Please review our [Privacy Policy](https://github.com/devjstar/planepal/wiki/privacy) for information on how we collect, use, and protect your personal data.
+At PlanePal, we prioritize the privacy of our users. Please review our [Privacy Policy](https://github.com/DevJSTAR/PlanePal/wiki/Privacy) for information on how we collect, use, and protect your personal data.
 
 ## Children’s Online Privacy Protection Act (COPPA)
 
@@ -46,7 +46,7 @@ By using our services, you represent that you are of legal age to form a binding
 
 ## Usage Restrictions
 
-You agree not to use our services in a manner that infringes on intellectual property or other rights, violates any law or regulation, or is harmful, fraudulent, threatening, or objectionable. Unauthorized use of account credentials, interference with the proper functioning of services, and any attempt to obtain the password or security information of other users are strictly prohibited.
+You agree not to use our services in a manner that infringes on intellectual property or other rights, violates any law or regulation, or is harmful, fraudulent, threatening, or objectionable. We reserve the right to ban you for reasons that have not been listed.
 
 ## Rights in the Services
 
@@ -74,7 +74,7 @@ Any dispute arising out of or related to these Terms will be resolved through bi
 
 ## Miscellaneous
 
-These Terms constitute the entire agreement between you and PlanePal, superseding any prior agreements. If any provision is found to be unenforceable, it will be limited or eliminated to the minimum extent necessary, and the remaining provisions will remain in full force. You and PlanePal agree that these Terms are not intended to confer any third-party beneficiary rights.
+These Terms constitute the entire agreement between you and PlanePal, superseding any prior agreements. If any provision is found to be unenforceable, it will be limited or eliminated to the minimum extent necessary, and the remaining provisions will remain in full force. You and PlanePal agree that these Terms are not intended to confer any third-party beneficiary rights. By using our services, you also agree to comply with [Discord's Terms of Service](https://discord.com/terms).
 
 ## Contact Information
 
