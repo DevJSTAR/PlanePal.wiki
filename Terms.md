@@ -1,6 +1,7 @@
 # Terms of Service
 
 **Effective Date: [Release Date]**
+**Last Updated: July 26, 2024
 
 Welcome to PlanePal, a service provided by [JSTAR's Dévelopment](https://jstarsdevelopment.github.io). Please read the following terms carefully, as they outline the rules and restrictions that govern your use of our PlanePal Discord bot. If you have any questions, concerns, or comments regarding these terms or our services, please contact us at planepalbot@gmail.com or our [Support Server](https://discord.gg/GbvXQXHY6Q).
 
