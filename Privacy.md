@@ -37,7 +37,7 @@ Our services are not intended for users under the age of thirteen (13). If you a
 
 ## Data Sharing
 
-We do not sell or rent your personal information to third parties. We may share your information with trusted third-party service providers who assist us in providing and improving PlanePal.
+We do not sell, rent, or share your personal information with third parties. We may share information with Discord as required for service operations, but Discord already has access to your user data.
 
 ## Termination of Data, Premium Access, and Blacklisting
 
