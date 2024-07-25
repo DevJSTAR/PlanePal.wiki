@@ -31,7 +31,7 @@ We may update and modify these Terms to improve our services. We reserve the rig
 
 ## Privacy
 
-At PlanePal, we prioritize the privacy of our users. Please review our [Privacy Policy](https://github.com/DevJSTAR/PlanePal/wiki/Privacy) for information on how we collect, use, and protect your personal data.
+At PlanePal, we prioritize the privacy of our users. Please review our [Privacy Policy](https://github.com/devjstar/planepal/wiki/privacy) for information on how we collect, use, and protect your personal data.
 
 ## Children’s Online Privacy Protection Act (COPPA)
 
