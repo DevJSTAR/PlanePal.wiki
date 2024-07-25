@@ -47,7 +47,6 @@ PlanePal was initially developed in Python, starting on February 15, 2023. Howev
 - **daily**: Claim coins daily for extra boost.
 - **weekly**: Claim coins weekly for extra boost.
 - **redeem**: Redeem codes for rewards.
-- **shop**: Explore various shops, with the Plane Shop currently being the primary option.
 - Additional bug fixes and improvements.
 
 > [!NOTE]
