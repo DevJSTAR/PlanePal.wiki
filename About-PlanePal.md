@@ -64,6 +64,9 @@ PlanePal was initially developed in Python, starting on February 15, 2023. Howev
 
 ### 🤝 Join the Journey
 
-PlanePal is more than just a bot; it's a journey of continuous improvement and innovation. Join me in shaping the future of virtual airline management on Discord.
+PlanePal is more than just a bot; it's a journey of continuous improvement and innovation. By joining us, you contribute to shaping the future of virtual airline management on Discord. 
+
+> [!IMPORTANT]
+> Before using our services, please read our [Terms of Service](https://github.com/devjstar/planepal/wiki/terms) and [Privacy Policy](https://github.com/devjstar/planepal/wiki/privacy), as well as [Discord's Terms of Service](https://discord.com/terms) and [Discord's Privacy Policy](https://discord.com/privacy). Your continued use of PlanePal signifies your acceptance of these terms and policies.
 
 Feel free to contribute, report bugs, or suggest features. Your feedback is invaluable to the growth of PlanePal!
