@@ -2,7 +2,8 @@
 ### [ℹ About PlanePal](https://github.com/devjstar/planepal/wiki/about-planepal)<br>
 ### [💰 Getting Started](https://github.com/devjstar/planepal/wiki/getting-started)<br>
 ### [🌟 PlanePal Premium](https://github.com/devjstar/planepal/wiki/planepal-premium)<br>
-### 🏷 [Redeem Codes](https://github.com/devjstar/planepal/wiki/redeem-codes)<br>
+### [🏷 Redeem Codes](https://github.com/devjstar/planepal/wiki/redeem-codes)<br>
+### [🥇 Achievements](https://github.com/devjstar/planepal/wiki/achievements)<br>
 ### [📋 Command Documentation](https://github.com/devjstar/planepal/wiki/command-documentation)<br>
 ### [⚠ Troubleshooting](https://github.com/devjstar/planepal/wiki/troubleshooting)<br>
 ### [📢 Changelog](https://github.com/devjstar/planepal/wiki/changelog)<br>
