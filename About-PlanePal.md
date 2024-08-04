@@ -69,7 +69,7 @@ For any issues, questions, or feedback regarding PlanePal or our team, you can r
 
 ### 📜 Terms of Service & Privacy Policy
 
-We value your privacy and are committed to protecting your personal information. Please read our [Terms of Service](https://example.com/terms) and [Privacy Policy](https://example.com/privacy) for more details.
+We value your privacy and are committed to protecting your personal information. Please read our [Terms of Service](https://github.com/devjstar/planepal/wiki/terms) and [Privacy Policy](https://github.com/devjstar/planepal/wiki/privacy) for more details.
 
 ### 🤝 Join the Journey
 
