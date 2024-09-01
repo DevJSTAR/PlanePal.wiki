@@ -41,3 +41,4 @@
 | ping | /ping | Get the bot's ping. | N/A |
 | invite | /invite | Invite PlanePal to your server. | N/A |
 | settings | p!settings | Change the bot, server, or premium settings. | setting |
+| suggest | p!suggest | Suggest new features you want to see within PlanePal or improvements for already existing features. | N/A |
