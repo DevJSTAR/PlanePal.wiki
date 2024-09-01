@@ -32,6 +32,7 @@
 | about | p!about | Get information about this bot. Displays quotes by contributors. | credits |
 | balance | p!balance \[@user\] | Check your or someone else's wallet. | bal, wallet |
 | statistics | p!statistics \[@user\] | View the statistics of yours or the mentioned user. | stat, stats, statistic |
+| achievements | p!achievements | View your achievements! | badges |
 
 ## 🛠 Utility Commands
 
