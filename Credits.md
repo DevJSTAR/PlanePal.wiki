@@ -7,16 +7,16 @@ Welcome to the Credits section of PlanePal. Here are the names listed of the bea
 ## 💻 Development
 
 - **[jstargameryt](https://linktr.ee/jstarsdev)** – Founder, and Head Developer of PlanePal.
-- **[vipsecure](https://instagram.com/vipsecure_real/)** – Developer.
 
 ## 🧪 Testing
 
 - **[dev_jinzo](https://github.com/pernio)** – Advisor, Beta Tester.
+- **alphayg** – Code Contributor, Beta Tester
 - **toooast.** – Code Contributor, Beta Tester.
+- **[vipsecure](https://instagram.com/vipsecure_real/)** – Beta Tester.
 - **hyperhunter** – Beta Tester
 - **\_.deejay\_** – Beta Tester
 - **haseebo** – Beta Tester
-- **alphayg** – Beta Tester
 
 # 🎭 Graphics
 
