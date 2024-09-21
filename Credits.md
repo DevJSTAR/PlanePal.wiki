@@ -15,7 +15,7 @@ Welcome to the Credits section of PlanePal. Here are the names listed of the bea
 - **toooast.** – Code Contributor, Beta Tester.
 - **[vipsecure](https://instagram.com/vipsecure_real/)** – Code Contributor.
 - **[ploszukiwacz](https://ploszukiwacz.is-a.dev/)** – Beta Tester.
-- **equatechnologies** – Beta Tester.
+- **[equatechnologies](https://equabg.neocities.org/socials)** – Beta Tester.
 - **toxicwavehd** – Beta Tester.
 - **hyperhunter** – Beta Tester.
 - **\_.deejay\_** – Beta Tester.
