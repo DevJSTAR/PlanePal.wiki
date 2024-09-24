@@ -33,8 +33,7 @@ It's possible that Discord may be having connectivity or latency issues. You can
 
 ### 🚫 Error Code 403: Forbidden Access
 - This error may occur when attempting to access commands without the necessary permissions.
-- Examples include trying to access premium settings without a premium subscription or accessing server settings without the "Manage Server" permission.
-- If (you, or a server you are executing this in is) banned, will trigger this error.
+- This may occur when trying to access developer-exclusive commands or functions.
 
 ### ❌ Error Code 409: Already Obtained
 - This error is encountered when attempting to claim or obtain an item that has already been acquired.
