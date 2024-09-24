@@ -57,5 +57,6 @@ It's possible that Discord may be having connectivity or latency issues. You can
 - Triggered when running a command without the required permissions.
 - For example, trying to change the server's prefix without the "Manage Server" permission.
 - The bot may also face this error if it lacks essential permissions for executing commands or styling them with emojis.
+- To resolve this issue, please do what the error says and give the permissions to the bot or the user executing this command.
 
 Please refer to this troubleshooting guide if you encounter any issues while using PlanePal. If problems persist, feel free to seek assistance or report it to our [Support Server](https://discord.gg/GbvXQXHY6Q)
