@@ -30,4 +30,4 @@ Personalize your PlanePal experience with additional customization options.
 ### Q: How do I report an issue with PlanePal Premium?<br>
 **A:** If you encounter any issues with PlanePal Premium, use the **report** command or join our [Support Server](https://discord.gg/GbvXQXHY6Q) to contact our support team for assistance.
 
-Upgrade to PlanePal Premium today and enhance your virtual airline management experience! Thank you for supporting PlanePal development. ✈️
+Upgrade to PlanePal Premium today and enhance your virtual airline management experience! Thank you for supporting PlanePal's development. ✈️
