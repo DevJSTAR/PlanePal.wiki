@@ -57,4 +57,4 @@ We may update this Privacy Policy periodically to reflect changes in our practic
 
 If you have any questions or concerns about this Privacy Policy, please contact us at planepalbot@gmail.com or our [Support Server](https://discord.gg/GbvXQXHY6Q).
 
-Thank you for using PlanePal! 🫃🥵👅💦💦🥰
+Thank you for using PlanePal!
