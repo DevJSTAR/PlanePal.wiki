@@ -47,7 +47,7 @@ In the event of a termination of your data, premium access, or ban/blacklisting,
 
 - **Premium Access Termination:** Termination of premium access, for any reason that violates our [Terms of Service](https://github.com/devjstar/planepal/wiki/terms), will not entitle you to a refund. Any fees paid are non-refundable.
 
-- **Blacklist:** We reserve the right to ban or blacklist users for violating our [Terms of Service](https://github.com/devjstar/planepal/wiki/terms) or engaging in malicious activities. Such actions are taken to ensure the security and integrity of PlanePal and its community. For more information on how we deal with blacklisting users/servers and their data, read the [Blacklisting Wiki](https://github.com/devjstar/planepal/wiki/blacklisting).
+- **Blacklist:** We reserve the right to ban users for violating our [Terms of Service](https://github.com/devjstar/planepal/wiki/terms) or engaging in malicious activities. Such actions are taken to ensure the security and integrity of PlanePal and its community. For more information on how we deal with blacklisting users/servers and their data, read the [Blacklisting Wiki](https://github.com/devjstar/planepal/wiki/blacklisting).
 
 ## Changes to Privacy Policy
 
@@ -57,4 +57,4 @@ We may update this Privacy Policy periodically to reflect changes in our practic
 
 If you have any questions or concerns about this Privacy Policy, please contact us at planepalbot@gmail.com or our [Support Server](https://discord.gg/GbvXQXHY6Q).
 
-Thank you for using PlanePal!
+Thank you for using PlanePal! 🫃🥵👅💦💦🥰
