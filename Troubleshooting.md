@@ -35,9 +35,17 @@ It's possible that Discord may be having connectivity or latency issues. You can
 - This error may occur when attempting to access commands without the necessary permissions.
 - This may occur when trying to access developer-exclusive commands or functions.
 
+### 🔍 Error Code 404: Not Found
+- This error occurs when the requested resource or command cannot be found or doesn't exist.
+- Double-check the spelling of what you typed.
+
 ### ❌ Error Code 409: Already Obtained
 - This error is encountered when attempting to claim or obtain an item that has already been acquired.
 - For instance, trying to redeem a code that has already been redeemed will trigger this error.
+
+### 🕐 Error Code 429: Cooldown
+- Occurs when attempting to run a command that is currently on cooldown.
+- Users will need to wait until the cooldown period expires before reusing the command.
 
 ### 🐛 Error Code 500: Unexpected Error
 - This error occurs when a command encounters an unexpected error or bug. This may happen due to [Missing Permissions](https://github.com/DevJSTAR/PlanePal/wiki/Troubleshooting/#-error-code-4011-missing-permissions) or other reasons.
@@ -47,10 +55,6 @@ It's possible that Discord may be having connectivity or latency issues. You can
 - Hang tight! You've wandered into a work zone. This feature is currently under construction by our talented developers.
 - Keep an eye out for future updates as we refine and polish this command. We appreciate your patience!
 - For more details or to share your thoughts, join our [Discord Server](https://discord.gg/GbvXQXHY6Q) and engage with the community.
-
-### 🕐 Error Code 503: Cooldown
-- Occurs when attempting to run a command that is currently on cooldown.
-- Users will need to wait until the cooldown period expires before reusing the command.
 
 ### 🔐 Error Code 4011: Missing Permissions
 - Triggered when running a command without the required permissions.
