@@ -4,7 +4,7 @@ PlanePal is a cutting-edge Discord bot that simulates the thrill of managing vir
 
 ### 🌐 About the Developer
 
-Hi there! I'm Muhammad Junaid, aka JSTAR, a 14-year-old full-stack web developer with a passion for Discord development. I've been part of the Discord community since the age of 9 and started coding when I was 10. With multiple course certificates in HTML, CSS, JS, and Python, I bring a wealth of knowledge to the development table.
+Hi there! I'm Muhammad Junaid, aka JSTAR, a 15-year-old full-stack web developer with a passion for Discord development. I've been part of the Discord community since the age of 9 and started coding when I was 10. With multiple course certificates in HTML, CSS, JS, and Python, I bring a wealth of knowledge to the development table.
 
 <img src="https://i.imgur.com/8D1fILf.png" height="auto" width="600px">
 
