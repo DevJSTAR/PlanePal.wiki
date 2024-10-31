@@ -6,7 +6,7 @@ Welcome to the Credits section of PlanePal. Here are the names listed of the bea
 
 ## 💻 Development
 
-- **[notjstar](https://linktr.ee/jstarsdev)** – Founder, and Developer of PlanePal.
+- **[notjstar](https://linktr.ee/jstarsdev)** – Founder, Developer.
 
 ## 🧪 Testing
 
@@ -27,7 +27,7 @@ Welcome to the Credits section of PlanePal. Here are the names listed of the bea
 
 ## 🎨 Designers
 
-- **[jstargameryt](https://linktr.ee/jstarsdev)** – Founder, and Developer of PlanePal.
+- **[notjstar](https://linktr.ee/jstarsdev)** – Founder, Developer.
 
 ## ✨ Used from sources
 
